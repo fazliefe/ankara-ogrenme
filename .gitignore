@@ -1,0 +1,17 @@
+# Yerel gizli yapılandırma (gerçek anahtarlar)
+.env
+.env.local
+.env.*.local
+**/frontend-next/env.docker
+**/rag1/.env
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build
+dist/
+*.egg-info/
