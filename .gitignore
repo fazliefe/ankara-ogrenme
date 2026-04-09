@@ -15,3 +15,8 @@ venv/
 # Build
 dist/
 *.egg-info/
+
+# RAG / veri (çok büyük; yerelde yeniden indekslenir)
+**/rag1/chroma_db/
+**/preprocess_preview/
+**/output_enhanced/

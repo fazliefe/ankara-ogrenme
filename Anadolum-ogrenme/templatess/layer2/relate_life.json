@@ -1,0 +1,307 @@
+{
+  "source": {
+    "pdf": "/Users/atakanbayil/Desktop/MIR/Anadolum/yazilim_iceren_pdfler/bilisim_sistemleri-3443-0-0-0-2109-V01_EISBN_yi.pdf"
+  },
+  "template": {
+    "name": "relate_life",
+    "description": "Real-world case study block ('Yaşamla İlişkilendir') with article title, body text, and source citation",
+    "detection_rules": [
+      "START: span['text'].strip() == 'Yaşamla İlişkilendir'  AND  span['size'] >= 13",
+      "CONT : no heading; fill=#D1D8C2 block starts at y0 < 100; immediately follows START or CONT page"
+    ],
+    "color_signatures": {
+      "brand_red": {
+        "rgb": [
+          165,
+          45,
+          59
+        ],
+        "hex": "#A52D3B"
+      },
+      "teal": {
+        "rgb": [
+          25,
+          147,
+          181
+        ],
+        "hex": "#1993B5"
+      },
+      "content_bg": {
+        "rgb": [
+          209,
+          216,
+          194
+        ],
+        "hex": "#D1D8C2"
+      }
+    }
+  },
+  "total_blocks": 8,
+  "relate_life_blocks": [
+    {
+      "page_indices": [
+        15
+      ],
+      "page_numbers": [
+        16
+      ],
+      "chapter_no": 1,
+      "title": "Siber Savaşa Hazır mıyız?",
+      "body_text": "saldırı hâlinde sinyal verecek sensörler yerleştir Çoğumuz için İnternet e-posta, haberler, eğ meyi planladı. Özellikle elektrik, nükleer, hava kontrol gibi ulusal güvenliği doğrudan etkileye lence, sosyalleşme ve alışveriş için kullandığımız bir araçtır. Ama devlet kurumlarıyla ilişkisi olan cek sistemlerle işe başlandı. bilgisayar güvenlik uzmanları ve hatta onların Siber saldırı teknolojileri gelişmektedir ve korsan (hacker) meslektaşları internetin gelişen eldeki kanunlarla mevzuat, saldırılara karşı koy korsanlık teknikleri nedeniyle bir savaş alanı ol mada yetersiz kalmaktadır. Her siber saldırı ola duğunu söylemektedir. Siber savaş, güvenlik uz yından sonra şüpheli devletler veya kişiler açık manları için sadece tehlikeleri belirlemek değil lansa da karşı tarafın inkâr etmesiyle bir suç isnat aynı zamanda failleri izleyip adalete teslim etmek edilememektedir. Bu nasıl olabilir? Temel neden, açısından da göz korkutucu ve meydan okumayı saldırganın siber uzaydaki kimliğini belirlemenin gerektiren bir durumdur. Siber savaş pek çok tür neredeyse imkânsız olması ve kolayca inkâr edile de olabilir. Genellikle korsanlar kötü niyetli casus bilmesidir. Güvenlik uzmanlarının esas endişesi, yazılımları kullanarak sunuculara pek çok bilgisa saldırıların elektrik ağı, finansal sistem veya ile yardan aynı anda büyük ölçekli DDoS saldırıları tişim sistemi gibi kritik kaynaklara yapılmasıdır. yapmaktadır. Bir başka yöntem, bilgisayara uzak Amerika siber güvenlik uzmanları bu tür saldı tan izinsiz olarak girip e-postaları ve dosyaları sil rılardan korunmak için diğer ülkelerle ortak bir mek veya kullanıcıların ekranlarına uzaktan mü zeminde anlaşma yapılmasını sağlayacak bir po dahale etmektir. 2009 Temmuzunda Amerikan litika oluşturulmasını önermektedir. Ayrıca pek ve Güney Kore devlet kurumları DDoS saldırı çok endüstri analisti siber güvenlik konusunda sına uğradı ve yaklaşık olarak 65000 bilgisayara bir dağınıklık olmasından ve haber alma kurum saldırı oldu. Etkilenen Amerikan siteleri arasında ları arasında bir liderin olmamasından endişe et beyaz saray, gizli servis, menkul kıymetler borsa mektedir. Bu amaçla Mayıs 2010’da Pentagon ve sı da vardı. Saldırı karmaşık değildi. Ama geniş askerî ağlar arasındaki koordinasyonu sağlamak bir alanda etkiliydi ve birbirlerini etkilediler. Pek amacıyla Cybercom kurulmuştur. Bu da başka bir çok Amerikan ve Güney Kore sitesi işlemlerini soruyu ortaya çıkarmıştır: Amerikan haber alma durdurdu. Amerika’nın denizaşırı uçuşlarını yö kuruluşlarına siber güvenlik için ne kadar yetki neten Ulusal Havacılık Dairesinin (FAA) sistemi verilmeli? Siber saldırıların sınırları gözetmesi söz de 2006’da saldırıya uğradı ve Alaska üzerindeki konusu değildir. Örneğin NSA, bir saldırı kayna hava trafiği bir süreliğine kesildi. 2007 ve 2008’de ğının Amerika sınırları içinden olduğunu belir korsanlar Pentagon’un 300 milyon dolar değe lerse bunu var olan kanunlarla soruşturabilir. Öte rindeki ortak taarruz uçağı projesine zorla girip, yandan bazı uzmanlar, Amerikan kuruluşlarının üretildiğinde uçağın savunmasını kolaylaştıracak Amerika ile anlaşması olan ülkelerin kuruluşla tasarım ve elektronikle ilgili tera baytlarca bilgiyi rıyla ortak hareket etse bile bilgisayar işlemlerini çaldılar. Neyse ki çok hassas bilgilere ait veriler yönetmenin etkin bir yolu olmadığına inanmak İnternete bağlı bir bilgisayarda değildi. Aralık tadır. Siber saldırılardan korunmanın bir yolu da 2009’da korsanlar Amerika ve Güney Kore’nin, diğer ülkelerin haber alma kuruluşlarının sağla Kuzey Kore’ye karşı yapacakları ortak bir saldırı yacağı olanaklarla bazı e-posta mesajlarını incele stratejisine ait sunuyu yayınladı. mek olabilir. Belki kanunlar etkin siber güvenliği Bu olaylar ve diğer saldırıların üzerine fede sağlayacak şekilde değiştirilmelidir. Siber suçları ral hükümet kritik altyapılarda çalışan özel şir izlemenin çok zor olduğu ispatlandığı için belki de en iyi savunma, güçlü bir saldırıdır. ketlere karşı olan siber saldırıları belirlemek için kusursuz vatandaş isminde bir program ilan etti. Laudon, K. C., Laudon J. P. (2012). Amerikan Ulusal Güvenlik Ajansı (NSA), kritik altyapılara ait ağlarda çalışılan bilgisayarlara siber Management Information Systems, 12th ed. Prentice Hall, kitabından özetlenerek alınmıştır.",
+      "source": "Laudon, K. C., Laudon J. P. (2012). Amerikan Ulusal Güvenlik Ajansı (NSA), kritik Management Information Systems, 12th ed. altyapılara ait ağlarda çalışılan bilgisayarlara siber Prentice Hall, kitabından özetlenerek alınmıştır.",
+      "pages": [
+        {
+          "page_index": 15,
+          "page_number": 16,
+          "page_role": "start",
+          "clip": {
+            "x1": 52.4,
+            "y1": 98.46,
+            "x2": 507.44,
+            "y2": 737.76
+          }
+        }
+      ]
+    },
+    {
+      "page_indices": [
+        57,
+        58
+      ],
+      "page_numbers": [
+        58,
+        59
+      ],
+      "chapter_no": 2,
+      "title": "Niçin Her İşletme Artırılmış Gerçeklik (AG)",
+      "body_text": "akıllı sistemlerde rekabet edip edemeyeceğine ka- dar değişen yeni stratejik seçimler ortaya koyar. Elimizdeki dijital veri zenginliği ile bunları ABÜ teknolojileri kullanımı ile insan arayü- uyguladığımız fiziksel dünya arasında temel bir zü olarak artan gücüyle birlikte AG’nin yükselen kopukluk mevcuttur. Gerçekler üç boyutlu iken, etkinliği, bazı yeni stratejik soruları da gündeme kararlarımızı ve eylemlerimizi etkileyen zengin getirmiştir. Cevaplar her şirketin işini ve kendi veriler, iki boyutlu sayfalarda ve ekranlarda sıkı- koşullarını yansıtırken AG, her firmanın strateji- şıp kalmıştır. Gerçek ve dijital dünyalar arasında- sine giderek daha fazla entegre olacaktır. ki bu uçurum, dünya çapında milyarlarca Akıllı, İşte şirketlerin karşılaştığı temel sorular: Bağlantılı Ürün (ABÜ) tarafından üretilen bilgi 1. selinden yararlanma yeteneğimizi sınırlar. Şirketler Dijital verileri ve görüntüleri fiziksel dün- AG’nin, müşteriler, ürün yetenekleri ve de- yaya yerleştiren bir dizi teknoloji olan artırılmış ğer zinciri üzerindeki potansiyel etkisini tart- gerçeklik, bu açığı kapatmayı ve keşfedilmemiş malıdır. ve benzersiz insan yeteneklerinden yararlanma- 2. yı vadediyor. AG henüz emekleme döneminde AG, birden fazla farklılaşma olmasına rağmen, ana akıma girmeye hazırlanı- yor; bir tahmine göre, AG teknolojisine yapılan yolunu açar. Ürünlerin yeteneklerini geniş- leten, müşterilere daha fazla bilgi veren ve harcamaların 2020’de 60 milyar doları bulacağı ürün sadakatini artıran deneyimler yaratabi- öngörülmektedir. AG, üniversitelerden sosyal gi- rişimlere kadar her sektördeki şirketleri ve diğer lir. Ürünlerin işlevselliğini veya kullanım ko- laylığını artıran AG arayüzleri, aynı zamanda birçok örgüt türünü etkileyecektir. Önümüzdeki ürün desteğini, servis hizmetini ve çalışma aylarda ve yıllarda, AG öğrenme, karar verme ve fiziksel dünya ile etkileşim kurma şeklimizi de- süresini iyileştirmek gibi önemli farklılıklar ortaya koyabilir. Son olarak AG’nin, müşte- ğiştirecektir. Ayrıca AG, işletmelerin müşterilere rilerin ürünleri nasıl kullandığına ilişkin yeni hizmet etme, çalışanları eğitme, ürün tasarlama türden geri bildirimler sağlama kapasitesi, ve yaratma, değer zincirlerini yönetme ve nihaye- tinde nasıl rekabet edeceklerini de değiştirecektir. şirketlerin ürün farklılaştırması için daha fazla fırsat yakalamasına yardımcı olabilir. 3. AG, şirketlerin nasıl rekabet edeceği üzerin- AG, her firmanın keşfetme- de yaygın bir etkiye sahip olacaktır. ABÜ’ler he- si gereken yeni verimlilikler sağlar. Eğitim, men hemen tüm endüstrilerin yapısını ve ayrıca servis, montaj, tasarım ve değer zincirinin bunlar içindeki rekabetin doğasını değiştiriyor, diğer bölümlerinin maliyetini önemli ölçüde bu süreçte genellikle endüstri sınırlarını genişle- düşürebilir. Ayrıca, fiziksel arayüz ihtiyacını tiyor. ABÜ’ler, üreticiler için hangi işlevselliğin azaltarak üretim maliyetlerini önemli ölçü- takip edileceğinden ve veri haklarının ve güven- de azaltabilir. Her şirketin, stratejik konum- liğinin nasıl yönetileceğinden, bir şirketin ürün landırmasıyla tutarlı bir şekilde AG odaklı kapsamının genişletilip genişletilmeyeceğine ve maliyet azaltma çabalarına öncelik vermeye",
+      "source": null,
+      "pages": [
+        {
+          "page_index": 57,
+          "page_number": 58,
+          "page_role": "start",
+          "clip": {
+            "x1": 51.69,
+            "y1": 97.76,
+            "x2": 506.73,
+            "y2": 676.81
+          }
+        },
+        {
+          "page_index": 58,
+          "page_number": 59,
+          "page_role": "continuation",
+          "clip": {
+            "x1": 60.2,
+            "y1": 82.87,
+            "x2": 515.24,
+            "y2": 561.3
+          }
+        }
+      ]
+    },
+    {
+      "page_indices": [
+        82
+      ],
+      "page_numbers": [
+        83
+      ],
+      "chapter_no": 3,
+      "title": "Sahtesini hazırlamışlar",
+      "body_text": "Ankara Emniyet Müdürlüğü Siber Suçlarla Mücadele Şube Müdürlüğü ekipleri, önceki gün son yıl ların en önemli operasyonlarından birini gerçekleştirdi. Ekipler, GSM (telefon) operatörü firmalarından birinin şifresini kanunsuz yollarla ele geçirip, yaklaşık 50 milyon aboneye ait kişisel bilgileri kullanarak dolandırıcılık yapan ve kimlik bilgilerini yasa dışı bahis sitelerinde satan 16 kişilik suç örgütünü çökertti. Ekipler; Ankara, Adana, Antalya, Hatay, Karabük, Denizli, İstanbul, Kırklareli’ndeki suç örgütü üyelerinin abonelere ait kimlik bilgilerine ulaşıp T.C. kimlik numarası, nüfus cüzdanı fotokopisi, adres, anne kızlık soyadı, anne-baba isimleri, doğum yeri ve tarihi gibi bilgilerle sahte kimlik hazırladıklarını da tespit etti. Milyonlarca kişiye ait kimlik bilgilerinin, bu art niyetli kişilerin hatta üçüncü şahısların eline geçmesi riskleri de beraberinde getiriyor. Vatandaşın acil alabileceği önlemler var. İşte dikkat edilmesi gerekenler: • Kimlik bilgileri çalınan kişi adına kredi alınabilir. • Ayrıca kredi çeken başka birisine kefil yapılabilir. • Şirket kurulabilir. • Sahte kimlik çıkarılabilir. • İnternet bankacılığı sisteminde kullanılabilir. • Sizin adınıza resmî işlemler gerçekleştirilebilir. • Sizin adınıza telefon hattı alınabilir. • İkametgah adresiniz öğrenilebilir. • Kira kontratı yapılabilir. • Telefon hattınızın ayrıntılı faturasına ulaşılabilir. Kimlik bilgilerinin çalındığından şüphelenenler neler yapabilir? Bu konuda alınabilecek acil önlem ler var. Çalıştığınız bankalarla iletişime geçip, bilginiz dışında herhangi bir işlem yapılıp yapılmadığını müşteri hizmetlerinden ya da bankadan öğrenmelisiniz. Kimlik bilgileriniz ile sizin isminize telefon hattı alınıp alınmadığını, su, elektrik, doğalgaz aboneliği yapılıp yapılmadığını e-Devlet (turkiye.gov.tr) sistemine girerek sorgulayabilirsiniz. Doğum tarihinizi, doğum yerinizi bilen suç çetesi üyeleri şifrenizi bulmaya çalışabilir. Bu ihtimale karşı tanımadığınız kişilerle hiçbir şekilde şifrenizi ve telefonunuza gelen SMS deki bilgileri paylaşmayın. Kimlik bilgilerinin çalındığı ile ilgili çıkan haberler başka dolandırıcıları da harekete geçiriyor. Sırf bunun için sahte site kuran internet korsanları mevcut. Bu konuda Adli Bilişim Uzmanı ve Emekli Polis uyarıyor: “İnternette ya da sosyal medyada sahte linklerle ve içinde virüs barındıran sahte web siteleriyle GSM operatörü mağduru olup olmadığınızı teyit etmek için oluşturulan internet sitelerine sakın giriş yapıp bilgilerinizi vermeyiniz. Bu linkleri tıklama anında kimlik avı tuzağına düşmeyiniz.” Sorgulanan kimlik numarasıyla birlikte, kullanılan bilgisayarda kayıtlı banka ve sosyal medya he saplarına ait şifrelerin ele geçirilebileceğine dikkat çeken Adli Bilişim Uzmanı şunları söyledi: “Çalınan kimlikler nedeniyle, yaklaşık 50 milyon yurttaş tehlikedeyken, bir de bu sitelerden sorgu lama yapmak tehlikeyi farklı bir boyuta taşıyabilir. Sorgulanan kimlik numarasıyla birlikte, kullanılan bilgisayarda kayıtlı banka ve sosyal medya hesapları şifrelerini kaptırmamak için bu sitelere yaklaşma mak gerekiyor.” : https://www.milliyet.com.tr/ekonomi/kimlik-tuzagina-dikkat-2904985, Erişim Tarihi 23.04.2020.",
+      "source": null,
+      "pages": [
+        {
+          "page_index": 82,
+          "page_number": 83,
+          "page_role": "start",
+          "clip": {
+            "x1": 60.91,
+            "y1": 82.62,
+            "x2": 515.94,
+            "y2": 743.92
+          }
+        }
+      ]
+    },
+    {
+      "page_indices": [
+        104,
+        105
+      ],
+      "page_numbers": [
+        105,
+        106
+      ],
+      "chapter_no": 4,
+      "title": "SAP CRM (MİY) ürününün temel özelllikleri",
+      "body_text": "SAP CRM, tüm kanallarda üstün nitelikli etkileşimleri ve deneyimleri kolaylaştırarak müşteri ve işletmeyi işbirliğine teşvik etmektedir. Çalışanların her zaman, her yerde işletmeye yönelik işlevleri yü- rütmelerini ve müşterileriyle olan etkileşimlerini yönetmelerini sağlamaktadır. Tüm müşteri bilgilerinin kapsamlı ve gerçek zamanlı görünümünü işlemlerin yürütülebilmesi için kullanabilmekte ve küresel iş ağı ile işbirliğini destekleyebilmektedir. Müşterilerin düşüncelerine kolayca erişilebilmeye, böylece iş- letmeyi farklılaştırıp büyütebilmeye, üstün nitelikli müşteri deneyimleri yaşatmaya ve işi daha avantajlı hâle getirmeye olanak tanımaktadır. SAP CRM uygulaması, bir dizi pazarlama, satış ve hizmet sürecinin ele alınmasına yardımcı olur. Tüm kanallarda tutarlı ve amaca uygun etkileşimler sağlanabilir. Müşteri bilgilerine doğru ve zamanın- da erişim, müşterinin şirketiyle olan tüm ilişkisi boyunca her bağlantıdan en iyi şekilde yararlanmasına olanak verebilir. SAP CRM değer zincirinin tamamında müşteri değeri, müşteri sadakati ve kârlılığın sağlanmasına yardımcı olabilir.",
+      "source": "SAP CRM, tüm kanallarda üstün nitelikli etkileşimleri ve deneyimleri kolaylaştırarak müşteri ve işletmeyi işbirliğine teşvik etmektedir. Çalışanların her zaman, her yerde işletmeye yönelik işlevleri yü- rütmelerini ve müşterileriyle olan etkileşimlerini yönetmelerini sağlamaktadır. Tüm müşteri bilgilerinin",
+      "pages": [
+        {
+          "page_index": 104,
+          "page_number": 105,
+          "page_role": "start",
+          "clip": {
+            "x1": 60.2,
+            "y1": 255.74,
+            "x2": 515.24,
+            "y2": 667.24
+          }
+        },
+        {
+          "page_index": 105,
+          "page_number": 106,
+          "page_role": "continuation",
+          "clip": {
+            "x1": 51.69,
+            "y1": 82.17,
+            "x2": 506.73,
+            "y2": 476.23
+          }
+        }
+      ]
+    },
+    {
+      "page_indices": [
+        136
+      ],
+      "page_numbers": [
+        137
+      ],
+      "chapter_no": 5,
+      "title": null,
+      "body_text": "tiğimiz günlerde Huawei, Huawei Pay üzerinden Koronavirüs salgını, dijitalleşmeye yönelik çalışan yeni fiziksel kredi kartı Huawei Card’ı duyurdu. Benzer şekilde Google da fiziksel öde projelerin daha hızlı bir şekilde hayata geçmesine me kartı çıkaran teknoloji devleri arasında yerini neden oldu. Nisan ayında teknoloji devi şirketler yeni kredi kartlarını ve ödeme sistemlerini duyu almaya hazırlanıyor. Henüz resmî olarak duyu rurken, Çin’in dijital para birimi Dijital Yuan ile rulmayan Google Card’a ait ilk bilgiler, Chrome ilgili yeni bilgiler paylaşıldı. tarayıcısında bulunan otomatik form doldurma özelliğindeki bir satırla keşfedildi. Kredi özelliği Koronavirüs salgını tüm olumsuz etkilerinin taşımayacak olan bu kartın Google Pay üzerin yanı sıra, dijitalleşme gibi önemli alanlarda far kındalığın artmasına neden oldu. Koronavirüs den çalışacağı, çok sayıda mağaza ile anlaşmalı nedeniyle tüm dünyada e-ticaret ve temassız öde olacağı biliniyor. Diğer kartlardan farklı olarak ise Google Card’da yapılan harcama noktaları me teknolojilerine olan talepte artış yaşanıyor. Google Haritalar üzerinden görünebilecek ve ya Bununla birlikte, finansal teknolojiler alanındaki pılan harcamalara yönelik uygulama aracılığıyla yeni projeler bu dönemde daha hızlı bir şekilde hayata geçiyor. detaylı analizler sunulacak. Teknoloji dünyasının önemli isimleri, ilk https://www.hurriyet.com.tr/teknoloji/ olarak Apple ile başlayan Apple Card ödeme sis odeme-sistemlerinde-dijitallesme-hiz- temine benzer yeni girişimlerde bulunuyor. Geç kazandi-41503944, Erişim tarihi: 29/04/2020",
+      "source": "Teknoloji dünyasının önemli isimleri, ilk https://www.hurriyet.com.tr/teknoloji/ olarak Apple ile başlayan Apple Card ödeme sis­ odeme-sistemlerinde-dijitallesme-hiz- temine benzer yeni girişimlerde bulunuyor. Geç­ kazandi-41503944, Erişim tarihi: 29/04/2020",
+      "pages": [
+        {
+          "page_index": 136,
+          "page_number": 137,
+          "page_role": "start",
+          "clip": {
+            "x1": 60.2,
+            "y1": 448.2,
+            "x2": 515.24,
+            "y2": 745.55
+          }
+        }
+      ]
+    },
+    {
+      "page_indices": [
+        148,
+        149
+      ],
+      "page_numbers": [
+        149,
+        150
+      ],
+      "chapter_no": 6,
+      "title": "Çalışanlar Neden Birbirleriyle Bilgi Paylaş­",
+      "body_text": "paylaşma sözü veriyor ama bunu yapmıyor veya aslında bilgiyi paylaşabilecekken bunu yapama Şirketler, çalışanlarının bildikleri her şeyi yacağını söylüyor. birbirleriyle paylaşmasını ister. Yapılan birçok Peki, bu davranışın nedeni ne? İşlerin ve gö araştırmaya göre bu paylaşımlar daha fazla ya revlerin tasarımı, çalışanların iş arkadaşlarıyla bil ratıcılığı, daha fazla inovasyonu ve daha iyi per gi paylaşmasına veya onlardan bilgi saklamasına formansı tetikler. Bu önerme kişiler, takımlar ve etki edebiliyor. Özellikle, insanların çok büyük kurumların bütünü için geçerlidir. Tüm bunlara miktarda bilgiyi kullanmasını ve karmaşık sorun karşın, şirketlerin bilgi paylaşımını teşvik etme ları çözmesini gerektiren bilişsel açıdan karmaşık ye yönelik tüm çabalarına (örneğin açık ofisler) işlerde ve daha fazla otonomi vadeden  işlerde rağmen çalışanların çoğu bildiklerini kendilerine bilgi paylaşımı öne çıkarılıyor. Yöneticiler, işlerin saklıyor. Bu duruma genelde bilgi gizleme veya bu özelliklerine odaklanmak suretiyle çalışanların bilgiyi kendine saklama adı veriliyor. Bunu yapan daha fazla paylaşmasına ve daha az bilgi gizleme çalışanlar bir şey bilmiyormuş gibi davranıyor, sine yardımcı olabilir.",
+      "source": null,
+      "pages": [
+        {
+          "page_index": 148,
+          "page_number": 149,
+          "page_role": "start",
+          "clip": {
+            "x1": 60.2,
+            "y1": 491.06,
+            "x2": 515.24,
+            "y2": 744.84
+          }
+        },
+        {
+          "page_index": 149,
+          "page_number": 150,
+          "page_role": "continuation",
+          "clip": {
+            "x1": 51.69,
+            "y1": 82.17,
+            "x2": 506.73,
+            "y2": 477.68
+          }
+        }
+      ]
+    },
+    {
+      "page_indices": [
+        199,
+        200
+      ],
+      "page_numbers": [
+        200,
+        201
+      ],
+      "chapter_no": 7,
+      "title": null,
+      "body_text": "1990’lı yılların başında perakende sektörü henüz zincir mağazaları sayesinde tüm pazarı ele geçir memişken gündelik alışverişimizi köşedeki mahalle bakkalından yapıyorduk. Her mahalle bakkalının da olmazsa olmazı, bir kara kaplı defteri olurdu. Bizim mahallenin köşesindeki bakkalımız ise o veresiye defterinin yanı sıra bir başka defter daha tutuyordu. O yıllarda ticaretin ne olduğunu anlamaya çalışan meraklı bir çocuk olarak bir gün kendisine diğer defterde ne olduğunu sordum. Bana o defterde birçok şeyi not aldığını söyledi. İlk olarak müşterilerinin sorduğu ve dükkanında bulamadıkları ürünleri not alıyordu. Bu notları belirli aralıklarla inceleyerek satacağı ürünlerin listesine karar veriyordu (pazar tale bi analizi), sonra çevredeki bakkallara arada uğrayarak satılan ürünlerin fiyatlarını not alıyordu (rekabet analizi), her bir ürünün alış fiyatlarını da not alarak satış fiyatlarına karar veriyordu (maliyet analizi). O yıllarda yakın çevrede en uzun süre ayakta kalmayı başaran, hatta işlerini bile büyüten bu bakkalın sırrı nı herkes konuşuyor ve nedenini anlamaya çalışıyordu. Oysaki çok basit bir şeyi keşfetmişti: Veri analizi. İnsan algısı ve beyninin 3 boyutla sınırlandırılması sonucunda daha fazla boyuttan oluşan bir veri yapısının algılanması imkansız görülmektedir. İşletme sahipleri ya da yöneticilerin verilerini algılamaları ve yönetebilmeleri için de boyutlarında indirgeme yapılması gerekli. Bunun ilk adımı ve en basit yolu da verilerin görselleştirilmesidir. Son zamanlarda sıklıkla karşımıza çıkan bir kavram gibi dursa da veri gör selleştirme aslında uzun yıllardır hayatımızda var olan bir kavram. 2025 yılı itibarıyla birlikte üretilen verinin boyutunun 160 zetabayt olacağı tahmin ediliyor. Veri boyutunun artması ve insan algısının 3 boyutun üzerini yorumlayamaması ister istemez verilerin anlamlı hâle getirilmesi ihtiyacını oluşturuyor. Bu noktada veri görselleştirme süreci devreye giriyor.",
+      "source": null,
+      "pages": [
+        {
+          "page_index": 199,
+          "page_number": 200,
+          "page_role": "start",
+          "clip": {
+            "x1": 51.69,
+            "y1": 410.28,
+            "x2": 506.73,
+            "y2": 748.39
+          }
+        },
+        {
+          "page_index": 200,
+          "page_number": 201,
+          "page_role": "continuation",
+          "clip": {
+            "x1": 60.2,
+            "y1": 82.87,
+            "x2": 515.24,
+            "y2": 370.67
+          }
+        }
+      ]
+    },
+    {
+      "page_indices": [
+        231,
+        232
+      ],
+      "page_numbers": [
+        232,
+        233
+      ],
+      "chapter_no": 8,
+      "title": null,
+      "body_text": "Bir kurumda bir bilişim sistemi geliştirme projesi her ne kadar teknik bir konu gibi görünse de önemli olan geliştirilecek sistemin ilgili paydaşlar tarafından kabul edilebilir olmasıdır. Bu noktada in sani faktörler ön plana çıkmakta, dolayısıyla da sistemin uygulamaya geçirilmesi aşamasında çok çeşitli zorluklar yaşanabilmektedir. Aşağıdaki vakada, uygulama servis sağlayıcılarından hizmet alımı şeklinde edinilen sistemin uygulamaya geçirilmesi aşamasında yaşanmış olan sorunlardan ve bu sorunlara nasıl yaklaşıldığından bahsedilmektedir. Dijital ürünlerde bir lider olan XYZ Şirketi, çok uluslu bir şirket olup yılda tahmini 70 milyar dolar toplam gelir elde etmektedir. Şirket, tüm web ve mobil uygulamalarının güvenli bir şekilde kullanılması amacıyla, güvenlik testi aracı kullanmakta ve bu araç için de dünyanın en büyük uygulama güvenliği şirketlerinden biriyle anlaşmış bulunmaktadır. Ancak bazı hizmet deneyimleri ve üst yönetimde yaşanan sorunlar nedeniyle şirket yönetimi, başka bir araç için başka bir güvenlik hizmeti şirketi ile anlaşmaya karar verir. Geçiş projesinde tek bir engel bulunmaktadır. XYZ Şirketindeki sistem kullanıcıları, yeni araca geçiş aşamasında kendilerine ek işler çıkacağı düşüncesiyle, güvenlik açığı tarama aracını değiştirmeye",
+      "source": null,
+      "pages": [
+        {
+          "page_index": 231,
+          "page_number": 232,
+          "page_role": "start",
+          "clip": {
+            "x1": 52.14,
+            "y1": 489.98,
+            "x2": 507.18,
+            "y2": 748.39
+          }
+        },
+        {
+          "page_index": 232,
+          "page_number": 233,
+          "page_role": "continuation",
+          "clip": {
+            "x1": 60.2,
+            "y1": 82.17,
+            "x2": 515.24,
+            "y2": 529.41
+          }
+        }
+      ]
+    }
+  ]
+}
